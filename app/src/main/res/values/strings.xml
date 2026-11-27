@@ -1,16 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">40kCC</string>
-    <string name="home_button">Home</string>
-    <string name="deployment_text">Deployments</string>
-    <string name="faction_text">Factions</string>
-    <string name="game_text">Games</string>
-    <string name="live_round_text">Live Round</string>
-    <string name="primary_mission_text">Primary Missions</string>
-    <string name="secondary_mission_text">Secondary Missions</string>
-    <string name="outcome_text">Outcomes</string>
-    <string name="player_text">Players</string>
-    <string name="prediction_text">Predictions</string>
-    <string name="round_text">Rounds</string>
-    <string name="team_text">Teams</string>
-    <string name="tournament_text">Tournaments</string>
+
+    <!-- Navigation -->
+    <string name="nav_live">Live</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_events">Events</string>
+    <string name="nav_roster">Roster</string>
+    <string name="nav_reference">Reference</string>
+    <string name="history_title">History</string>
+    <string name="settings_title">Settings</string>
+
+    <!-- Common actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_more">More options</string>
+    <string name="action_clear">Clear</string>
+    <string name="none_option">None</string>
+    <string name="all_option">All</string>
+    <string name="shortcut_new_item">New item</string>
+    <string name="shortcut_save">Save form</string>
+    <string name="shortcut_close">Close form</string>
+    <string name="loading">Loading…</string>
+    <string name="state_selected">Selected</string>
+    <string name="select_item_hint">Select an item to see its details</string>
+
+    <!-- Field errors -->
+    <string name="error_name_required">Enter a name</string>
+    <string name="error_name_taken">That name is already used</string>
+    <string name="error_team_required">Choose a team</string>
+    <string name="error_rounds_required">Add at least one round</string>
+    <string name="error_round_required">Choose a round</string>
+    <string name="error_player_required">Choose a player</string>
+    <string name="error_faction_required">Choose a faction</string>
+    <string name="error_score_required">Enter a score</string>
+    <string name="error_score_range">Enter a score from 0 to 200</string>
+
+    <!-- Operation errors -->
+    <string name="error_save_failed">Couldn\'t save. Please try again.</string>
+    <string name="error_delete_failed">Couldn\'t delete. Please try again.</string>
+    <string name="error_team_in_use">%1$s can\'t be deleted while tournaments use it: %2$s</string>
+    <string name="message_deleted">Deleted</string>
+
+    <!-- Reference -->
+    <string name="reference_factions">Factions</string>
+    <string name="reference_primary_missions">Primary missions</string>
+    <string name="reference_deployments">Deployments</string>
+    <string name="reference_detachments">Detachments</string>
+    <string name="reference_super_faction">Super faction</string>
+    <string name="reference_map_description">Deployment map for %1$s</string>
+    <string name="faction_icon_description">%1$s icon</string>
+    <string name="search_hint">Search</string>
+    <string name="no_results">No matches</string>
+
+    <!-- Roster -->
+    <string name="roster_players">Players</string>
+    <string name="roster_teams">Teams</string>
+    <string name="player_new">New player</string>
+    <string name="player_edit">Edit player</string>
+    <string name="player_name">Name</string>
+    <string name="player_nickname">Nickname (optional)</string>
+    <string name="player_preferred_faction">Preferred faction</string>
+    <string name="player_teams">Teams</string>
+    <string name="player_no_teams">Not on any team</string>
+    <string name="player_record">Record</string>
+    <string name="player_record_value">%1$d games · %2$d team points</string>
+    <string name="player_delete_title">Delete %1$s?</string>
+    <string name="player_delete_text">Their games will be deleted too. This can\'t be undone.</string>
+    <string name="players_empty_title">No players yet</string>
+    <string name="players_empty_text">Add the players on your teams.</string>
+    <string name="team_new">New team</string>
+    <string name="team_edit">Edit team</string>
+    <string name="team_name">Team name</string>
+    <string name="team_members">Members</string>
+    <string name="team_no_members">No players on this team yet. Add players from the Players tab.</string>
+    <string name="team_tournaments">Tournaments</string>
+    <string name="team_delete_title">Delete %1$s?</string>
+    <string name="team_delete_text">Players stay in your roster. This can\'t be undone.</string>
+    <string name="teams_empty_title">No teams yet</string>
+    <string name="teams_empty_text">Create your team before adding a tournament.</string>
+    <plurals name="member_count">
+        <item quantity="one">%d player</item>
+        <item quantity="other">%d players</item>
+    </plurals>
+
+    <!-- Events -->
+    <string name="tournament_new">New tournament</string>
+    <string name="tournament_edit">Edit tournament</string>
+    <string name="tournament_name">Tournament name</string>
+    <string name="tournament_date">Date</string>
+    <string name="tournament_team">Your team</string>
+    <string name="tournament_rounds">Rounds</string>
+    <string name="tournament_add_round">Add round</string>
+    <string name="tournament_remove_round">Remove round %1$d</string>
+    <string name="tournament_move_round_up">Move round %1$d up</string>
+    <string name="tournament_move_round_down">Move round %1$d down</string>
+    <string name="tournament_round_has_games">Round %1$d has %2$d games. Saving will delete them.</string>
+    <string name="tournament_delete_title">Delete %1$s?</string>
+    <string name="tournament_delete_text">All its rounds and games will be deleted. This can\'t be undone.</string>
+    <string name="tournament_needs_team">Create a team first. Every tournament is played by one of your teams.</string>
+    <string name="tournament_summary">%1$s · %2$s</string>
+    <string name="events_empty_title">No tournaments yet</string>
+    <string name="events_empty_text">Add a tournament and its rounds to start tracking games.</string>
+    <string name="round_number">Round %1$d</string>
+    <string name="round_primary">Primary mission</string>
+    <string name="round_deployment">Deployment</string>
+    <string name="open_live_round">Open in Live</string>
+    <plurals name="game_count">
+        <item quantity="one">%d game</item>
+        <item quantity="other">%d games</item>
+    </plurals>
+    <plurals name="round_count">
+        <item quantity="one">%d round</item>
+        <item quantity="other">%d rounds</item>
+    </plurals>
+
+    <!-- Games -->
+    <string name="game_new">New game</string>
+    <string name="game_edit">Edit game</string>
+    <string name="game_tournament">Tournament</string>
+    <string name="game_round">Round</string>
+    <string name="game_player">Your player</string>
+    <string name="game_player_faction">Faction</string>
+    <string name="game_detachments">Detachments</string>
+    <string name="game_detachments_none">No detachments chosen</string>
+    <string name="game_detachment_other">Other detachment</string>
+    <string name="game_detachment_add">Add detachment</string>
+    <string name="game_disposition">Force Disposition</string>
+    <string name="game_opponent">Opponent</string>
+    <string name="game_opponent_name">Opponent name (optional)</string>
+    <string name="game_opponent_faction">Opponent faction</string>
+    <string name="game_initial_prediction">Prediction</string>
+    <string name="game_not_on_team_warning">%1$s isn\'t on %2$s.</string>
+    <string name="game_vs">%1$s vs %2$s</string>
+    <string name="game_unknown_opponent">Opponent</string>
+    <string name="game_pairing">Pairing</string>
+    <string name="game_prediction_current">Current prediction</string>
+    <string name="game_prediction_initial">Initial prediction</string>
+    <string name="game_prediction_timeline">Prediction history</string>
+    <string name="game_prediction_none">No prediction</string>
+    <string name="game_outcome">Result</string>
+    <string name="game_outcome_none">Not played yet</string>
+    <string name="game_record_outcome">Enter result</string>
+    <string name="game_edit_outcome">Edit result</string>
+    <string name="game_clear_outcome">Clear result</string>
+    <string name="game_change_prediction">Change prediction</string>
+    <string name="game_score">%1$d – %2$d</string>
+    <string name="game_team_points">%1$d–%2$d team points</string>
+    <string name="game_delete_title">Delete this game?</string>
+    <string name="game_delete_text">Its result and prediction history will be deleted. This can\'t be undone.</string>
+    <string name="games_empty_title">No games yet</string>
+    <string name="games_empty_text">Add the pairings for a round once you have a tournament and players.</string>
+    <string name="games_need_setup">Create a tournament and a player first.</string>
+    <string name="outcome_title">Result</string>
+    <string name="outcome_player_score">%1$s score</string>
+    <string name="outcome_opponent_score">%1$s score</string>
+    <string name="outcome_preview">Team points: %1$d – %2$d</string>
+    <string name="outcome_preview_pending">Enter both scores to see team points</string>
+
+    <!-- Live round -->
+    <string name="live_title">Live round</string>
+    <string name="live_select_round">Choose round</string>
+    <string name="live_choose_tournament">Tournament</string>
+    <string name="live_choose_round">Round</string>
+    <string name="live_team">Team: %1$s</string>
+    <string name="live_low">Low</string>
+    <string name="live_mid">Mid</string>
+    <string name="live_high">High</string>
+    <string name="live_projection">Projection</string>
+    <string name="live_thresholds">Lose at %1$d or less · Win at %2$d or more (of %3$d)</string>
+    <string name="live_points_needed">%1$d more points needed at the low end to win</string>
+    <string name="live_points_secured">The win is secured even at the low end</string>
+    <string name="live_completed">%1$d of %2$d games finished</string>
+    <string name="live_status_winning">Winning</string>
+    <string name="live_status_contested">Contested</string>
+    <string name="live_status_losing">Losing</string>
+    <string name="live_no_events_title">Nothing to follow yet</string>
+    <string name="live_no_events_text">Create a team and a tournament first, then add games to a round.</string>
+    <string name="live_no_games_title">No games in this round</string>
+    <string name="live_no_games_text">Add the pairings for this round to start projecting.</string>
+    <string name="live_add_game">Add game</string>
+    <string name="go_to_events">Go to Events</string>
+
+    <!-- Force Dispositions (game terms, kept in English in every language) -->
+    <string name="disposition_take_and_hold" translatable="false">Take and Hold</string>
+    <string name="disposition_purge_the_foe" translatable="false">Purge the Foe</string>
+    <string name="disposition_disruption" translatable="false">Disruption</string>
+    <string name="disposition_reconnaissance" translatable="false">Reconnaissance</string>
+    <string name="disposition_priority_assets" translatable="false">Priority Assets</string>
+
+    <!-- History -->
+    <string name="history_filter_player">Player</string>
+    <string name="history_filter_faction">Faction</string>
+    <string name="history_accuracy">Prediction accuracy</string>
+    <string name="history_accuracy_value">%1$d of %2$d finished games landed inside the initial prediction</string>
+    <string name="history_accuracy_none">Finish some games with a prediction to see accuracy</string>
+    <string name="history_hit">Prediction held</string>
+    <string name="history_miss">Prediction missed</string>
+    <string name="history_empty_title">No finished games</string>
+    <string name="history_empty_text">Results you enter appear here.</string>
+
+    <!-- Settings -->
+    <string name="settings_dynamic_color">Use device colours</string>
+    <string name="settings_dynamic_color_text">Match your wallpaper colours (Android 12 and later)</string>
+    <string name="settings_dynamic_color_unavailable">Requires Android 12 or later</string>
+    <string name="settings_about">Version %1$s</string>
 </resources>

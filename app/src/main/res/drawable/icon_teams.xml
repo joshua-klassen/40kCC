@@ -1,9 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Symbols "groups" (filled), Apache License 2.0, github.com/google/material-design-icons.
+     Placeholder art: replace this file to use custom 40kCC artwork; the app picks it up automatically. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="200dp"
-    android:height="200dp"
-    android:viewportWidth="200"
-    android:viewportHeight="200">
-    <path
-        android:fillColor="#FF000000"
-        android:pathData="M87.77,0L112.23,0L117.4,37.37A65,65 0,0 1,131.98 43.41L162.06,20.64L179.36,37.94L156.59,68.02A65,65 0,0 1,162.63 82.6L200,87.77L200,112.23L162.63,117.4A65,65 0,0 1,156.59 131.98L179.36,162.06L162.06,179.36L131.98,156.59A65,65 0,0 1,117.4 162.63L112.23,200L87.77,200L82.6,162.63A65,65 0,0 1,68.02 156.59L37.94,179.36L20.64,162.06L43.41,131.98A65,65 0,0 1,37.37 117.4L0,112.23L0,87.77L37.37,82.6A65,65 0,0 1,43.41 68.02L20.64,37.94L37.94,20.64L68.02,43.41A65,65 0,0 1,82.6 37.37ZM100,70A30,30 0,0 0,100 130A30,30 0,0 0,100 70" />
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960">
+    <group android:translateY="960">
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M0-240v-63q0-43 44-70t116-27q13 0 25 .5t23 2.5q-14 21-21 44t-7 48v65H0Zm240 0v-65q0-32 17.5-58.5T307-410q32-20 76.5-30t96.5-10q53 0 97.5 10t76.5 30q32 20 49 46.5t17 58.5v65H240Zm540 0v-65q0-26-6.5-49T754-397q11-2 22.5-2.5t23.5-.5q72 0 116 26.5t44 70.5v63H780ZM160-440q-33 0-56.5-23.5T80-520q0-34 23.5-57t56.5-23q34 0 57 23t23 57q0 33-23 56.5T160-440Zm640 0q-33 0-56.5-23.5T720-520q0-34 23.5-57t56.5-23q34 0 57 23t23 57q0 33-23 56.5T800-440Zm-320-40q-50 0-85-35t-35-85q0-51 35-85.5t85-34.5q51 0 85.5 34.5T600-600q0 50-34.5 85T480-480Z" />
+    </group>
 </vector>

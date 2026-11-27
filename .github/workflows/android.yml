@@ -25,9 +25,19 @@ jobs:
       - name: Assemble debug
         run: ./gradlew --dependency-verification strict :app:assembleDebug
 
-      - name: Run lint
+      - name: Lint
         run: ./gradlew --dependency-verification strict :app:lintDebug
 
-      - name: Run unit tests
-        run: ./gradlew --dependency-verification strict :app:testDebugUnitTest
+      # Domain, database, ViewModel and Compose UI tests (Robolectric), plus screenshot
+      # comparison against the baselines in app/src/test/screenshots.
+      - name: Unit, UI and screenshot tests
+        run: ./gradlew --dependency-verification strict :app:verifyRoborazziDebug
 
+      - name: Upload reports
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: |
+            app/build/reports
+            app/build/outputs/roborazzi

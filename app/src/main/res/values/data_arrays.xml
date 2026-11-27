@@ -18,20 +18,6 @@
         <item>@array/DeployServoSkulls</item>
         <item>@array/VitalGround</item>
     </array>
-    <array name="SecondaryMissions">
-        <item>@array/ChillingRain</item>
-        <item>@array/HiddenSupplies</item>
-        <item>@array/ScramblerFields</item>
-        <item>@array/ChosenBattlefield</item>
-        <item>@array/SweepAndClear</item>
-        <item>@array/Minefields</item>
-        <item>@array/TargetsOfOpportunity</item>
-        <item>@array/DelayedReserves</item>
-        <item>@array/MaelstromOfBattle</item>
-        <item>@array/SupplyLines</item>
-        <item>@array/SecretIntel</item>
-        <item>@array/VoxStatic</item>
-    </array>
     <array name="Factions">
         <item>@array/AdeptaSororitas</item>
         <item>@array/AdeptusAstartes</item>
